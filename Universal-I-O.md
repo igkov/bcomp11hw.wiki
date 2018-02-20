@@ -22,6 +22,6 @@ Maximum input voltage: Vmax = 3.3V*(R16+R17)/R17. Please calculation R16/R17 for
 
 AN1 also have addition resistor R8, it avail connect NTC-termistor:
 
-![5V tolerance digital I/O](http://igorkov.org/domains/bcomp11v2-ios6-termist.png)
+![5V tolerance digital I/O](http://igorkov.org/images/bcomp11v2/bcomp11v2-ios6-termist.png)
 
 The second termistor pin connect to ground.

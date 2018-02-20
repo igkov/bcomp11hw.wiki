@@ -1,1 +1,1 @@
-Addition information.
+Additional information.

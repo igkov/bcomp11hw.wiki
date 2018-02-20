@@ -1,4 +1,5 @@
 The board have 3 universal I/O. Scheme of this:
+
 ![I/O scheme](http://igorkov.org/images/bcomp11v2/bcomp11v2-ios1-an2.png)
 
 You can use it in some scenario:

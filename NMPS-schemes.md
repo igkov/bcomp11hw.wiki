@@ -1,24 +1,5 @@
 # Combination meter
 
-Mitsubishi part numbers:
-
-| Part number | Description            |
-| ----------- | --------------------   |
-| 8100B172    | 2008 AT 3.2D (KH0)     |
-| 8100B176    | 2009-2010 AT 2.5D      |
-| 8100B653    | 2010-2011 AT 2.5D      |
-| 8100B739    | 2011-2012 AT 2.5D      |
-| 8100B740    | 2011-2012 AT 2.5D ASC  |
-| 8100C140    | 2012+ AT 2.5D ASC      |
-| 8100C143    | 2012+ AT 2.5D ASC      |
-| 8100B175    | 2009-2010 MT 2.5D      |
-| 8100B635    | 2010-2011 MT 2.5D      |
-| 8100B729    | 2011-2012 MT 2.5D      |
-| 8100B730    | 2011-2012  MT 2.5D ASC |
-| 8100C124    | 2014+ MT 2.5D          |
-| 8100C127    | 2012 MT 2.5D ASC       |
-| 8100C105    | 2014 / L200 2.5AT      |
-
 ![Combination meter](http://igorkov.org/images/nmps/nmps-combination-meter.png)
 
 ## Connector `C-102`
@@ -89,6 +70,25 @@ Mitsubishi part numbers:
 | 22         | Input of fuel gauge                     |
 | 23         | Input of turn-signal lamp RH switch     |
 | 24         | Input of high beam switch               |
+
+## Mitsubishi part numbers of combination meters:
+
+| Part number | Description            |
+| ----------- | --------------------   |
+| 8100B172    | 2008 AT 3.2D (KH0)     |
+| 8100B176    | 2009-2010 AT 2.5D      |
+| 8100B653    | 2010-2011 AT 2.5D      |
+| 8100B739    | 2011-2012 AT 2.5D      |
+| 8100B740    | 2011-2012 AT 2.5D ASC  |
+| 8100C140    | 2012+ AT 2.5D ASC      |
+| 8100C143    | 2012+ AT 2.5D ASC      |
+| 8100B175    | 2009-2010 MT 2.5D      |
+| 8100B635    | 2010-2011 MT 2.5D      |
+| 8100B729    | 2011-2012 MT 2.5D      |
+| 8100B730    | 2011-2012  MT 2.5D ASC |
+| 8100C124    | 2014+ MT 2.5D          |
+| 8100C127    | 2012 MT 2.5D ASC       |
+| 8100C105    | 2014 / L200 2.5AT      |
 
 ## Connection to combination meter
 

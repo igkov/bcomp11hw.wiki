@@ -72,3 +72,96 @@ This connector part number:
 | 25         | ILL + (button illumination signal)               |
 | 26         | IG1 (IG1 power supply)                           |
 
+## Combination meter
+
+Mitsubishi part numbers:
+
+| Part number | Description            |
+| ----------- | --------------------   |
+| 8100B172    | 2008 AT 3.2D (KH0)     |
+| 8100B176    | 2009-2010 AT 2.5D      |
+| 8100B653    | 2010-2011 AT 2.5D      |
+| 8100B739    | 2011-2012 AT 2.5D      |
+| 8100B740    | 2011-2012 AT 2.5D ASC  |
+| 8100C140    | 2012+ AT 2.5D ASC      |
+| 8100C143    | 2012+ AT 2.5D ASC      |
+| 8100B175    | 2009-2010 MT 2.5D      |
+| 8100B635    | 2010-2011 MT 2.5D      |
+| 8100B729    | 2011-2012 MT 2.5D      |
+| 8100B730    | 2011-2012  MT 2.5D ASC |
+| 8100C124    | 2014+ MT 2.5D          |
+| 8100C127    | 2012 MT 2.5D ASC       |
+| 8100C105    | 2014 / L200 2.5AT      |
+
+![Combination meter](http://igorkov.org/images/nmps/nmps-combination-meter.png)
+
+### Connector `C-102`
+
+![C-102](http://igorkov.org/images/nmps/nmps-conn-c102.png)
+
+| Pin number | Pin function                            |
+| ---------- | --------------------------------------- |
+| 51         | Glow indicator lamp <Diesel>            |
+| 52         | Charge warning lamp                     |
+| 53         | -                                       |
+| 56         | Input of turn-signal lamp LH switch     |
+| 57         | Earth                                   |
+| 58         | -                                       |
+| 59         | Over drive off indicator                |
+| 60         | A/T fluid temperature warning lamp      |
+| 61         | Oil pressure switch                     |
+| 62         | -                                       |
+| 63         | Check engine warning lamp               |
+| 64         | Water separator indicator lamp <Diesel> |
+
+### Connector `C-103`
+
+![C-103](http://igorkov.org/images/nmps/nmps-conn-c103.png)
+
+| Pin number | Pin function                            |
+| ---------- | --------------------------------------- |
+| 31         | Shift indicator - L                     |
+| 32         | -                                       |
+| 33         | -                                       |
+| 34         | Tachometer (engine speed)               |
+| 35         | Speedometer (vehicle speed)             |
+| 36         | Power supply from ignition switch (IG1) |
+| 37         | Shift indicator - 2                     |
+| 38         | Shift indicator - D                     |
+| 39         | Shift indicator - N                     |
+| 40         | Shift indicator - R                     |
+| 41         | Shift indicator - P                     |
+| 42         | Battery power supply                    |
+
+### Connector `C-104`
+
+![C-104](http://igorkov.org/images/nmps/nmps-conn-c104.png)
+
+| Pin number | Pin function                            |
+| ---------- | --------------------------------------- |
+| 1          | -                                       |
+| 2          | Door ajar warning lamp                  |
+| 3          | Rear differential lock mode             |
+| 4          | 2WD mode                                |
+| 5          | 	-                                      |
+| 6          | Centre differential lock mode           |
+| 7          | -                                       |
+| 8          | 4WD indicator lamp                      |
+| 9          |                                         |
+| 10         | -                                       |
+| 11         | Input of front fog lamp indicator lamp  |
+| 12         | Input of parking brake switch and brake fluid level switch |
+| 13         | Earth                                   |
+| 14         | -                                       |
+| 15         | Illumination (earth)                    |
+| 16         | Illumination (power supply)             |
+| 17         | Brake warning lamp                      |
+| 18         | SRS air bag warning lamp                |
+| 19         | ABS warning lamp                        |
+| 20         | -                                       |
+| 21         | Input of engine coolant temperature gauge |
+| 22         | Input of fuel gauge                     |
+| 23         | Input of turn-signal lamp RH switch     |
+| 24         | Input of high beam switch               |
+
+

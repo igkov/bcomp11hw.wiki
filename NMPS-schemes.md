@@ -1,6 +1,4 @@
-# hello
-
-## Combination meter
+# Combination meter
 
 Mitsubishi part numbers:
 
@@ -23,7 +21,7 @@ Mitsubishi part numbers:
 
 ![Combination meter](http://igorkov.org/images/nmps/nmps-combination-meter.png)
 
-### Connector `C-102`
+## Connector `C-102`
 
 ![C-102](http://igorkov.org/images/nmps/nmps-conn-c102.png)
 
@@ -42,7 +40,7 @@ Mitsubishi part numbers:
 | 63         | Check engine warning lamp               |
 | 64         | Water separator indicator lamp <Diesel> |
 
-### Connector `C-103`
+## Connector `C-103`
 
 ![C-103](http://igorkov.org/images/nmps/nmps-conn-c103.png)
 
@@ -61,7 +59,7 @@ Mitsubishi part numbers:
 | 41         | Shift indicator - P                     |
 | 42         | Battery power supply                    |
 
-### Connector `C-104`
+## Connector `C-104`
 
 ![C-104](http://igorkov.org/images/nmps/nmps-conn-c104.png)
 
@@ -92,17 +90,17 @@ Mitsubishi part numbers:
 | 23         | Input of turn-signal lamp RH switch     |
 | 24         | Input of high beam switch               |
 
-### Connection to combination meter
+## Connection to combination meter
 
 ![connect](http://igorkov.org/images/bcomp11v2-connect.png)
 
-## Mitsubishi media `8701A053`
+# Mitsubishi media `8701A053`
 
 ![Mitsubishi media (8701A053)](http://igorkov.org/images/nmps/media.png)
 
 Mitsubishi partnumber: 8701A053 (full documentation [here](http://igorkov.org/pdf/8701A053.pdf)).
 
-### Connector `C-129`
+## Connector `C-129`
 
 ![C-129](http://igorkov.org/images/nmps/nmps-conn-c129.png)
 
@@ -114,7 +112,7 @@ Mitsubishi partnumber: 8701A053 (full documentation [here](http://igorkov.org/pd
 | 33         | UNKNOWN (L-GND)  |
 | 34         | M-CLOCK          |
 
-### Connector `C-130`
+## Connector `C-130`
 
 ![C-130](http://igorkov.org/images/nmps/nmps-conn-c130.png)
 
@@ -135,15 +133,15 @@ Mitsubishi partnumber: 8701A053 (full documentation [here](http://igorkov.org/pd
 | 13         |  Front door speaker LH (-) |	
 | 14         |  Front door speaker RH (-) |	
 
-### Connector `C-131`
+## Connector `C-131`
 
 ![C-131](http://igorkov.org/images/nmps/nmps-conn-c131.png)
 
 Only one pin - GND. It's in case of 
 
-## RV Meter `8750A190` or `8750A347`
+# RV Meter `8750A190` or `8750A347`
 
-### Connector `C-168`
+## Connector `C-168`
 
 ![C-168](http://igorkov.org/images/nmps/nmps-conn-c168.png)
 

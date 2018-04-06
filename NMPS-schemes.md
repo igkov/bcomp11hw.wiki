@@ -166,6 +166,7 @@ This connector part number:
 | 25         | ILL + (button illumination signal)               |
 | 26         | IG1 (IG1 power supply)                           |
 
+# RV-Meter on NMPS'08 (grayscale screen)
 
 ## Connector `C-108` (RV-METER NMPS'08)
 
@@ -184,7 +185,6 @@ This connector part number:
 | 18           | SHIELD-GND (Audio)                           |
 | 19 - 22      | -                                            |
 | 23           | EX-TEMP (ambient temperature sensor signal)  |
-
 
 ## Connector `C-109` (RV-METER NMPS'08)
 

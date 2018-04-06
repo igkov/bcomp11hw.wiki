@@ -165,3 +165,55 @@ This connector part number:
 | 23         | GND – TEMP                                       |
 | 25         | ILL + (button illumination signal)               |
 | 26         | IG1 (IG1 power supply)                           |
+
+
+## Connector `C-108` (RV-METER NMPS'08)
+
+![C-108](http://igorkov.org/images/nmps/nmps-conn-c108.png)
+
+| Terminal No. | Signal Symbol                                |
+| ------------ | -------------------------------------------- |
+| 1 - 5        | -                                            |
+| 6            | DATA (ETACS SWS data signal via CAN adapter) |
+| 7            | M-DATA (Audio) (M-BUS data signal)           |
+| 8            | M-CLOCK (Audio) (M-BUS clock signal)         |
+| 9 - 14       | -                                            |
+| 15           | K (engine K-line signal via CAN adapter)     |
+| 16           | -                                            |
+| 17           | M-BUSY (Audio)                               |
+| 18           | SHIELD-GND (Audio)                           |
+| 19 - 22      | -                                            |
+| 23           | EX-TEMP (ambient temperature sensor signal)  |
+
+
+## Connector `C-109` (RV-METER NMPS'08)
+
+![C-109](http://igorkov.org/images/nmps/nmps-conn-c109.png)
+
+| Terminal No. | Signal Symbol                                |
+| ------------ | -------------------------------------------- |
+| 24           | ILL + (button illumination signal)           |
+| 25           | ACC (ACC power supply)                       |
+| 26           | +B                                           |
+| 27           | VSS (Vehicle speed pulse signal)             |
+| 28           | GND (earth)                                  |
+| 29 - 30      | -                                            |
+| 31           | GND - TEMP                                   |
+| 32           | ILL GND (button illumination signal)         |
+| 33           | FUEL GAUGE                                   |
+| 34 - 36      | -                                            |
+
+## Connector `C-110` (CAN ADAPTER NMPS'08)
+
+![C-110](http://igorkov.org/images/nmps/nmps-conn-c110.png)
+
+| Terminal No. | Signal Symbol                                |
+| ------------ | -------------------------------------------- |
+| 1            | +B                                           |
+| 2            | DATA (ETACS SWS data signal)                 |
+| 3            | -                                            |
+| 4            | GND (earth)                                  |
+| 5            | CAN L                                        |
+| 6            | CAN H                                        |
+| 7            | -                                            |
+| 8            | K (engine K-line signal)                     |

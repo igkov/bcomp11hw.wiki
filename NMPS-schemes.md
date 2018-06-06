@@ -174,24 +174,8 @@ This connector part number:
 
 | Terminal No. | Signal Symbol                                |
 | ------------ | -------------------------------------------- |
-| 1 - 5        | -                                            |
-| 6            | DATA (ETACS SWS data signal via CAN adapter) |
-| 7            | M-DATA (Audio) (M-BUS data signal)           |
-| 8            | M-CLOCK (Audio) (M-BUS clock signal)         |
-| 9 - 14       | -                                            |
-| 15           | K (engine K-line signal via CAN adapter)     |
-| 16           | -                                            |
-| 17           | M-BUSY (Audio)                               |
-| 18           | SHIELD-GND (Audio)                           |
-| 19 - 22      | -                                            |
+| 21 - 22      | -                                            |
 | 23           | EX-TEMP (ambient temperature sensor signal)  |
-
-## Connector `C-109` (RV-METER NMPS'08)
-
-![C-109](http://igorkov.org/images/nmps/nmps-conn-c109.png)
-
-| Terminal No. | Signal Symbol                                |
-| ------------ | -------------------------------------------- |
 | 24           | ILL + (button illumination signal)           |
 | 25           | ACC (ACC power supply)                       |
 | 26           | +B                                           |
@@ -202,6 +186,23 @@ This connector part number:
 | 32           | ILL GND (button illumination signal)         |
 | 33           | FUEL GAUGE                                   |
 | 34 - 36      | -                                            |
+
+## Connector `C-109` (RV-METER NMPS'08)
+
+![C-109](http://igorkov.org/images/nmps/nmps-conn-c109.png)
+
+| Terminal No. | Signal Symbol                                |
+| ------------ | -------------------------------------------- |
+| 1 - 5        | -                                            |
+| 6            | DATA (ETACS SWS data signal via CAN adapter) |
+| 7            | M-DATA (Audio) (M-BUS data signal)           |
+| 8            | M-CLOCK (Audio) (M-BUS clock signal)         |
+| 9 - 14       | -                                            |
+| 15           | K (engine K-line signal via CAN adapter)     |
+| 16           | -                                            |
+| 17           | M-BUSY (Audio)                               |
+| 18           | SHIELD-GND (Audio)                           |
+| 19 - 20      | -                                            |
 
 ## Connector `C-110` (CAN ADAPTER NMPS'08)
 

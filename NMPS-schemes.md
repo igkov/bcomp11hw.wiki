@@ -210,7 +210,7 @@ This connector part number:
 
 | Terminal No. | Signal Symbol                                |
 | ------------ | -------------------------------------------- |
-| 1            | +B                                           |
+| 1            | +B (realy ACC)                               |
 | 2            | DATA (ETACS SWS data signal)                 |
 | 3            | -                                            |
 | 4            | GND (earth)                                  |

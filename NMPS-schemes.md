@@ -232,7 +232,7 @@ DB-9 pinout:
 | 1            | GND                              |
 | 2            | CAN-L                            |
 | 3            | CAN-H                            |
-| 4            | AN1                              |
+| 4            | AN1 (Analog buttons)             |
 | 5            | AN2                              |
 | 6            | VCC (12V)                        |
 | 7            | RX                               |

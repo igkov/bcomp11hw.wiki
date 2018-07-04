@@ -221,4 +221,20 @@ This connector part number:
 
 ## Connector on GPS modules
 
-![C-110](http://igorkov.org/images/nmps/nmps-conn-gps.png)
+![BLS-4](http://igorkov.org/images/nmps/nmps-conn-gps.png)
+
+## Connector on BCOMP11 module
+
+DB-9 pinout:
+
+| Terminal No. | Signal Symbol                    |
+| ------------ | -------------------------------- |
+| 1            | GND                              |
+| 2            | CAN-L                            |
+| 3            | CAN-H                            |
+| 4            | AN1                              |
+| 5            | AN2                              |
+| 6            | VCC (12V)                        |
+| 7            | RX                               |
+| 8            | TX                               |
+| 9            | AN3                              |

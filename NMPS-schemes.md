@@ -172,20 +172,20 @@ This connector part number:
 
 ![C-108](http://igorkov.org/images/nmps/nmps-conn-c108.png)
 
-| Terminal No. | Signal Symbol                                |
-| ------------ | -------------------------------------------- |
-| 21 - 22      | -                                            |
-| 23           | EX-TEMP (ambient temperature sensor signal)  |
-| 24           | ILL + (button illumination signal)           |
-| 25           | ACC (ACC power supply)                       |
-| 26           | +B                                           |
-| 27           | VSS (Vehicle speed pulse signal)             |
-| 28           | GND (earth)                                  |
-| 29 - 30      | -                                            |
-| 31           | GND - TEMP                                   |
-| 32           | ILL GND (button illumination signal)         |
-| 33           | FUEL GAUGE                                   |
-| 34 - 36      | -                                            |
+| Terminal No. | Signal Symbol                                |  DB-9 Pin |
+| ------------ | -------------------------------------------- |-----------|
+| 21 - 22      | -                                            | -         |
+| 23           | EX-TEMP (ambient temperature sensor signal)  | 1         |
+| 24           | ILL + (button illumination signal)           | 2         |
+| 25           | ACC (ACC power supply)                       | 3         |
+| 26           | +B                                           | 4         |
+| 27           | VSS (Vehicle speed pulse signal)             | 5         |
+| 28           | GND (earth)                                  | 9         |
+| 29 - 30      | -                                            | -         |
+| 31           | GND - TEMP                                   | 6         |
+| 32           | ILL GND (button illumination signal)         | 7         |
+| 33           | FUEL GAUGE                                   | 8         |
+| 34 - 36      | -                                            | -         |
 
 ## Connector `C-109` (RV-METER NMPS'08)
 
@@ -218,3 +218,7 @@ This connector part number:
 | 6            | CAN H                                        |
 | 7            | -                                            |
 | 8            | K (engine K-line signal)                     |
+
+## Connector on GPS modules
+
+![C-110](http://igorkov.org/images/nmps/nmps-conn-gps.png)

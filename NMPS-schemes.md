@@ -153,7 +153,7 @@ This connector part number:
 | ---------- | ------------------------------------------------ |
 | 5          | M-BUSY (Audio)                                   |
 | 6          | M-DATA (Audio) (M-BUS data signal)               |
-| 7          | CAN L                                            |
+| 7          | CAN L (realy CAN H)                              |
 | 9          | Input of fuel gauge                              |
 | 10         | EX-TEMP (ambient temperature sensor signal)      |
 | 11         | ACC (ACC power supply)                           |
@@ -161,7 +161,7 @@ This connector part number:
 | 13         | VSS (Vehicle speed pulse signal)                 |
 | 14         | GND (earth)                                      |
 | 19         | M-CLOCK (Audio) (M-BUS clock signal)             |
-| 21         | CAN H                                            |
+| 21         | CAN H (realy CAN L)                              |
 | 23         | GND – TEMP                                       |
 | 25         | ILL + (button illumination signal)               |
 | 26         | IG1 (IG1 power supply)                           |
